@@ -4,6 +4,7 @@
 const NAV = [
   { id: "home", label: "홈" },
   { id: "problems", label: "교통 문제" },
+  { id: "spotlight", label: "스포트라이트" },
   { id: "systems", label: "AI 시스템" },
   { id: "dashboard", label: "통합 관제" },
   { id: "effects", label: "기대효과" },
