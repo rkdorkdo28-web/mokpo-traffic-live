@@ -2,7 +2,7 @@ function Effects() {
   return html`
     <section id="effects" className="anchor py-20">
       <div className="mx-auto max-w-7xl px-4">
-        <${SectionHead} page="PAGE 5 · 기대효과" title="실증 결과와 목포의 목표는 다릅니다"
+        <${SectionHead} page="PAGE 6 · 기대효과" title="실증 결과와 목포의 목표는 다릅니다"
           desc="파란 실선 카드는 다른 지역에서 보고된 결과, 점선 카드는 목포 도입을 위한 예측·정책 제안 목표입니다." />
 
         <h3 className="mb-4 flex items-center gap-2 text-2xl font-extrabold text-navy-900"><${Icon} name="BadgeCheck" size=${28} className="text-blue-600" />국내외 실제 사례 · 연구 결과</h3>

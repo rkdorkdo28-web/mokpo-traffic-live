@@ -47,8 +47,8 @@ function Hero() {
             인공지능을 활용해 보행자의 안전을 지키고, 불법주차와 교통정체를 개선하는 목포형 스마트 교통 시스템을 제안합니다.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <button onClick=${() => scrollToId("systems")} className="flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-4 text-lg font-bold text-white transition hover:bg-blue-500">
-              AI 교통 시스템 알아보기<${Icon} name="ArrowRight" />
+            <button onClick=${() => scrollToId("spotlight")} className="flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-4 text-lg font-bold text-white transition hover:bg-blue-500">
+              건널목 스포트라이트 체험하기<${Icon} name="ArrowRight" />
             </button>
             <button onClick=${() => scrollToId("effects")} className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-white/40 bg-white/10 px-6 py-4 text-lg font-bold text-white transition hover:bg-white/20">
               <${Icon} name="ChartColumn" />도입 기대효과 확인하기

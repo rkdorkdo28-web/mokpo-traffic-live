@@ -4,7 +4,7 @@ function Roadmap() {
   return html`
     <section id="roadmap" className="anchor py-20">
       <div className="mx-auto max-w-7xl px-4">
-        <${SectionHead} page="PAGE 7 · 도입 계획" title="작게 시작해 검증하며 넓히는 5단계"
+        <${SectionHead} page="PAGE 8 · 도입 계획" title="작게 시작해 검증하며 넓히는 5단계"
           desc="단계를 눌러 목표와 기대효과를 확인하세요. 시기와 규모는 제안안이며 예산·타당성 검토에 따라 달라집니다." />
         <ol className="relative grid gap-3 lg:grid-cols-5">
           <div className="absolute left-0 right-0 top-8 hidden h-1 rounded bg-slate-200 lg:block">

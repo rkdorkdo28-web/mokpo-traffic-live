@@ -58,7 +58,7 @@ function Dashboard() {
   return html`
     <section id="dashboard" ref=${sectionRef} className="anchor bg-navy-950 py-20">
       <div className="mx-auto max-w-7xl px-4">
-        <${SectionHead} dark page="PAGE 4 · 통합 관제" title="AI 통합 교통관제 대시보드"
+        <${SectionHead} dark page="PAGE 5 · 통합 관제" title="AI 통합 교통관제 대시보드"
           desc="먼저 목포의 지금 교통을 실시간 화면으로 보고, 아래에서 시간대별 실제 기록과 비교합니다. AI 감지 항목은 가상입니다." />
 
         <${LiveTraffic} />

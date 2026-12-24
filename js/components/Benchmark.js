@@ -17,7 +17,7 @@ function Benchmark() {
   return html`
     <section id="benchmark" className="anchor bg-white py-20">
       <div className="mx-auto max-w-7xl px-4">
-        <${SectionHead} page="PAGE 6 · 벤치마킹" title="해외·국내 스마트 교통 사례"
+        <${SectionHead} page="PAGE 7 · 벤치마킹" title="해외·국내 스마트 교통 사례"
           desc="도시를 선택하면 기술, 확인된 내용, 목포 도입 가능성을 볼 수 있습니다." />
         <div className="mb-5 flex flex-wrap gap-2" role="tablist">
           ${CASES.map((x, n) => html`<button key=${x.city} role="tab" aria-selected=${i === n} onClick=${() => setI(n)}

@@ -67,7 +67,7 @@ function Systems() {
   return html`
     <section id="systems" className="anchor bg-white py-20">
       <div className="mx-auto max-w-7xl px-4">
-        <${SectionHead} page="PAGE 3 · AI 시스템" title="AI 스마트 교통 시스템 5가지"
+        <${SectionHead} page="PAGE 4 · AI 시스템" title="AI 스마트 교통 시스템 5가지"
           desc="카드를 누르면 기존 문제, 기술, 작동 원리, 체감 효과, 참고 사례를 볼 수 있습니다. 모두 도입을 제안하는 기능입니다." />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           ${SYSTEMS.map((s, i) => html`

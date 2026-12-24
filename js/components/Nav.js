@@ -33,7 +33,7 @@ function Nav() {
           <span className="text-left text-sm font-extrabold leading-tight tracking-wide">MOKPO AI<br/><span className="text-sky-300">SMART TRAFFIC</span></span>
         </button>
         <nav className="hidden gap-1 lg:flex" aria-label="주 메뉴">${NAV.map((n) => item(n))}</nav>
-        <a href="present.html" className="ml-auto mr-1 flex items-center gap-1.5 whitespace-nowrap rounded-lg bg-sky-400 px-3 py-2 text-[15px] font-extrabold text-navy-950 hover:bg-sky-300 lg:ml-2 lg:mr-0"><${Icon} name="Presentation" size=${18} />발표 모드</a>
+        <a href=${SPOTLIGHT_INTRO} target="_blank" rel="noopener" className="ml-auto mr-1 flex items-center gap-1.5 whitespace-nowrap rounded-lg bg-sky-400 px-3 py-2 text-[15px] font-extrabold text-navy-950 hover:bg-sky-300 lg:ml-2 lg:mr-0"><${Icon} name="Presentation" size=${18} />발표 모드</a>
         <button onClick=${() => setOpen(!open)} aria-label="메뉴 열기" aria-expanded=${open}
           className="cursor-pointer rounded-lg p-2 text-white hover:bg-white/10 lg:hidden">
           <${Icon} name=${open ? "X" : "Menu"} size=${26} />
