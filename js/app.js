@@ -19,7 +19,7 @@ function App() {
     <div>
       <${Nav} />
       <main>
-        <${Hero} /><${Problems} /><${Systems} /><${Dashboard} />
+        <${Hero} /><${Problems} /><${Spotlight} /><${Systems} /><${Dashboard} />
         <${Effects} /><${Benchmark} /><${Roadmap} />
       </main>
       <${Footer} />
